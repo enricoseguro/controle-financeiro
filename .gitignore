@@ -1,0 +1,4 @@
+financeiro.db
+financeiro.db-*
+__pycache__/
+.venv/
